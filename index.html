@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saaketh's Website</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+
+        button {
+            background: #4CAF50;
+            color: white;
+            height: 25%;
+            width: 35%;
+        }
+
+        button:hover {
+            background: #ff0000;
+        }
+
+        #number {
+            font-size: xx-large;
+
+        }
+    </style>
+</head>
+
+<body>
+    <button id="number" onclick="addOne()">Click Me<p id="number"></p></button>
+
+
+    <script>
+        var i = 0
+        function addOne() {
+            i = i + 1;
+            document.getElementById("number").textContent = i;
+        }
+    </script>
+
+</body>
+
+</html>
